@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Kaushal Vadgama — Founder &amp; CEO at Ajanta Embedded Systems">
+  <defs>
+    <!-- PCB Grid Pattern (20px pitch) -->
+    <pattern id="pcb-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="0.7" fill="#1463A5" opacity="0.22"/>
+    </pattern>
+
+    <!-- Reusable Via (Annular Ring + Drill Hole) -->
+    <g id="via">
+      <circle cx="0" cy="0" r="3.4" fill="#071B36" stroke="#1463A5" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="1.3" fill="#0D1117"/>
+    </g>
+    <g id="via-cyan">
+      <circle cx="0" cy="0" r="3.4" fill="#071B36" stroke="#35BDF5" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="1.3" fill="#0D1117"/>
+    </g>
+
+    <!-- Reusable Test Point Pad -->
+    <g id="test-point">
+      <circle cx="0" cy="0" r="4.8" fill="#0D1117" stroke="#35BDF5" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="2.1" fill="#35BDF5" opacity="0.85"/>
+    </g>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect x="0" y="0" width="1200" height="240" rx="8" fill="#071B36"/>
+  <rect x="0" y="0" width="1200" height="240" rx="8" fill="url(#pcb-grid)"/>
+  <rect x="1" y="1" width="1198" height="238" rx="7" fill="none" stroke="#1463A5" stroke-width="1" opacity="0.55"/>
+
+  <!-- Technical Frame Corner Fiducials -->
+  <g stroke="#1463A5" stroke-width="1.2" fill="none" opacity="0.55">
+    <path d="M 16 28 V 16 H 28"/>
+    <path d="M 1172 16 H 1184 V 28"/>
+    <path d="M 16 212 V 224 H 28"/>
+    <path d="M 1172 224 H 1184 V 212"/>
+  </g>
+
+  <!-- Left Side: Identity Typography -->
+  <rect x="44" y="76" width="3" height="86" rx="1.5" fill="#1463A5"/>
+  <rect x="44" y="76" width="3" height="32" rx="1.5" fill="#35BDF5"/>
+
+  <text x="64" y="113"
+        font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+        font-size="38"
+        font-weight="600"
+        letter-spacing="0.4"
+        fill="#FFFFFF">Kaushal Vadgama</text>
+
+  <text x="65" y="149"
+        font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+        font-size="17"
+        font-weight="400"
+        letter-spacing="0.4"
+        fill="#C9D1D9">Founder &amp; CEO at Ajanta Embedded Systems</text>
+
+  <!-- Subtle Horizontal Divider Trace under Identity -->
+  <path d="M 65 173 H 360 L 372 185 H 442" fill="none" stroke="#1463A5" stroke-width="1.4" opacity="0.75"/>
+  <use href="#via-cyan" x="442" y="185"/>
+
+  <!-- ============================================================
+       Right Side: LQFP-48 Microcontroller & 45-Degree PCB Routing
+       Package Center: (910, 120), Body: 88x88 (866..954, 76..164)
+       ============================================================ -->
+
+  <!-- Primary Copper Traces (Industrial Blue #1463A5) -->
+  <g fill="none" stroke="#1463A5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left Bus -->
+    <path d="M 854 93 H 784 L 754 63 H 644"/>
+    <path d="M 854 99 H 778 L 748 69 H 668"/>
+    <path d="M 854 111 H 734 L 712 89 H 594"/>
+    <path d="M 854 129 H 696 L 678 147 H 564"/>
+    <path d="M 854 141 H 750 L 720 171 H 640"/>
+    <path d="M 854 147 H 756 L 726 177 H 664"/>
+    <path d="M 854 153 H 762 L 732 183 H 688"/>
+
+    <!-- Top Bus -->
+    <path d="M 877 64 V 44 L 857 24 H 740"/>
+    <path d="M 883 64 V 50 L 863 30 H 764"/>
+    <path d="M 913 64 V 46 L 927 32 H 1064"/>
+    <path d="M 937 64 V 60 L 949 48 H 1114"/>
+
+    <!-- Bottom Bus -->
+    <path d="M 877 176 V 196 L 857 216 H 740"/>
+    <path d="M 883 176 V 190 L 863 210 H 764"/>
+    <path d="M 889 176 V 184 L 869 204 H 788"/>
+    <path d="M 907 176 V 200 L 921 214 H 1040"/>
+    <path d="M 913 176 V 194 L 927 208 H 1064"/>
+    <path d="M 937 176 V 180 L 949 192 H 1114"/>
+
+    <!-- Right Bus -->
+    <path d="M 966 87 H 1018 L 1042 63 H 1140"/>
+    <path d="M 966 93 H 1024 L 1048 69 H 1158"/>
+    <path d="M 966 111 H 1068 L 1084 95 H 1168"/>
+    <path d="M 966 129 H 1062 L 1078 145 H 1152"/>
+    <path d="M 966 141 H 1024 L 1048 165 H 1158"/>
+    <path d="M 966 147 H 1018 L 1042 171 H 1140"/>
+  </g>
+
+  <!-- Signal / Clock Traces (Signal Cyan #35BDF5) -->
+  <g fill="none" stroke="#35BDF5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <path d="M 854 87 H 790 L 760 57 H 620"/>
+    <path d="M 854 105 H 740 L 718 83 H 570"/>
+    <path d="M 854 123 H 690 L 672 141 H 540"/>
+    <path d="M 854 135 H 702 L 684 153 H 588"/>
+    <path d="M 889 64 V 56 L 869 36 H 788"/>
+    <path d="M 907 64 V 40 L 921 26 H 1040"/>
+    <path d="M 931 64 V 54 L 943 42 H 1090"/>
+    <path d="M 931 176 V 186 L 943 198 H 1090"/>
+    <path d="M 966 105 H 1062 L 1078 89 H 1152"/>
+    <path d="M 966 123 H 1068 L 1084 139 H 1168"/>
+  </g>
+
+  <!-- Vias -->
+  <use href="#via-cyan" x="620" y="57"/>
+  <use href="#via" x="644" y="63"/>
+  <use href="#via" x="668" y="69"/>
+  <use href="#via" x="594" y="89"/>
+  <use href="#via-cyan" x="540" y="141"/>
+  <use href="#via" x="564" y="147"/>
+  <use href="#via" x="640" y="171"/>
+  <use href="#via" x="664" y="177"/>
+  <use href="#via" x="688" y="183"/>
+
+  <use href="#via" x="740" y="24"/>
+  <use href="#via" x="764" y="30"/>
+  <use href="#via-cyan" x="1040" y="26"/>
+  <use href="#via" x="1064" y="32"/>
+  <use href="#via" x="1114" y="48"/>
+
+  <use href="#via" x="740" y="216"/>
+  <use href="#via" x="764" y="210"/>
+  <use href="#via" x="788" y="204"/>
+  <use href="#via" x="1040" y="214"/>
+  <use href="#via" x="1064" y="208"/>
+  <use href="#via" x="1114" y="192"/>
+
+  <use href="#via" x="1140" y="63"/>
+  <use href="#via" x="1158" y="69"/>
+  <use href="#via" x="1168" y="95"/>
+  <use href="#via-cyan" x="1168" y="139"/>
+  <use href="#via" x="1152" y="145"/>
+  <use href="#via" x="1158" y="165"/>
+  <use href="#via" x="1140" y="171"/>
+
+  <!-- Circular Test Points & Labels -->
+  <use href="#test-point" x="570" y="83"/>
+  <use href="#test-point" x="588" y="153"/>
+  <use href="#test-point" x="788" y="36"/>
+  <use href="#test-point" x="1090" y="42"/>
+  <use href="#test-point" x="1090" y="198"/>
+  <use href="#test-point" x="1152" y="89"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#8B949E">
+    <text x="556" y="76">TP1</text>
+    <text x="574" y="166">TP2</text>
+    <text x="772" y="48">TP3</text>
+    <text x="1098" y="45">TP4</text>
+    <text x="1098" y="201">TP5</text>
+    <text x="1144" y="79">TP6</text>
+  </g>
+
+  <!-- LQFP-48 Gull-Wing Pads (12 per side, 6px pitch) -->
+  <g fill="#C9D1D9">
+    <!-- Top 12 Pins -->
+    <rect x="875.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="881.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="887.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="893.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="899.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="905.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="911.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="917.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="923.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="929.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="935.7" y="64" width="2.6" height="12" rx="0.6"/>
+    <rect x="941.7" y="64" width="2.6" height="12" rx="0.6"/>
+
+    <!-- Bottom 12 Pins -->
+    <rect x="875.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="881.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="887.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="893.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="899.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="905.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="911.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="917.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="923.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="929.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="935.7" y="164" width="2.6" height="12" rx="0.6"/>
+    <rect x="941.7" y="164" width="2.6" height="12" rx="0.6"/>
+
+    <!-- Left 12 Pins -->
+    <rect x="854" y="85.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="91.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="97.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="103.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="109.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="115.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="121.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="127.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="133.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="139.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="145.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="854" y="151.7" width="12" height="2.6" rx="0.6"/>
+
+    <!-- Right 12 Pins -->
+    <rect x="954" y="85.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="91.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="97.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="103.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="109.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="115.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="121.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="127.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="133.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="139.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="145.7" width="12" height="2.6" rx="0.6"/>
+    <rect x="954" y="151.7" width="12" height="2.6" rx="0.6"/>
+  </g>
+
+  <!-- LQFP Package Body & Silkscreen -->
+  <rect x="866" y="76" width="88" height="88" rx="3" fill="#0D1117" stroke="#1463A5" stroke-width="1.6"/>
+  <rect x="873" y="83" width="74" height="74" rx="1.5" fill="none" stroke="#35BDF5" stroke-width="0.8" opacity="0.35"/>
+
+  <!-- Pin 1 Dot Markers (Package & Silkscreen) -->
+  <circle cx="881" cy="91" r="2.8" fill="#35BDF5"/>
+  <circle cx="859" cy="69" r="1.8" fill="#C9D1D9" opacity="0.85"/>
+
+  <!-- Package Laser Marking -->
+  <text x="910" y="117" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="11" font-weight="600" letter-spacing="1.6" fill="#C9D1D9">MCU</text>
+  <text x="910" y="132" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="8.5" letter-spacing="0.9" fill="#8B949E">LQFP-48</text>
+</svg>

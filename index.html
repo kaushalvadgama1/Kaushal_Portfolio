@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaushal Vadgama — Embedded Hardware &amp; Firmware Portfolio</title>
+  <meta name="description" content="Engineering portfolio of Kaushal Vadgama — Founder &amp; CEO at Ajanta Embedded Systems, embedded hardware and firmware developer." />
+  <link rel="stylesheet" href="assets/portfolio.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <span class="nav-brand">kaushalvadgama1</span>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#workbench">Workbench</a>
+        <a href="#rd">R&amp;D</a>
+        <a href="#aes">AES</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme">Light Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Banner -->
+    <div class="banner-wrap">
+      <img class="banner-img" src="assets/banner.svg" alt="Kaushal Vadgama — Founder &amp; CEO at Ajanta Embedded Systems" />
+    </div>
+
+    <!-- Personal Introduction -->
+    <section class="hero-intro" aria-label="Introduction">
+      <p>I’m Kaushal, an Electronics and Communication Engineering student at Parul University in Vadodara, Gujarat, and the founder of Ajanta Embedded Systems.</p>
+      <p>I spend most of my time working on embedded controllers, designing electronic circuits and developing firmware for industrial applications.</p>
+      <p>I enjoy working through the complete development process, from selecting components and drawing schematics to bringing up a board and debugging the firmware.</p>
+
+      <div class="meta-strip">
+        <div class="meta-item">
+          <span class="meta-label">Position</span>
+          <span class="meta-value">Founder &amp; CEO, Ajanta Embedded Systems (AES)</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Education</span>
+          <span class="meta-value">B.Tech ECE, Parul University, Vadodara</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Primary Domains</span>
+          <span class="meta-value">Embedded Hardware, Firmware, Power &amp; Automation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">9 confirmed hardware, firmware, and industrial control builds</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by status">
+        <button type="button" class="filter-btn active" data-filter="all">All (9)</button>
+        <button type="button" class="filter-btn" data-filter="done">Completed &amp; Tested (2)</button>
+        <button type="button" class="filter-btn" data-filter="proto">Working Prototype (4)</button>
+        <button type="button" class="filter-btn" data-filter="dev">Under Development (3)</button>
+      </div>
+
+      <div class="record-list">
+        <details class="eng-record" data-status="proto" open>
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">01</span>
+              <span class="record-name">AES InduCore</span>
+              <span class="record-tag">ESP32 Industrial Automation Controller</span>
+            </span>
+            <span class="status-badge status-proto">Working Prototype</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Develop an ESP32-based industrial controller combining local field I/O, industrial serial communication, and wireless local monitoring.</p>
+              </div>
+              <div class="record-field">
+                <h4>Hardware &amp; Interfaces</h4>
+                <p>ESP32 microcontroller, industrial digital inputs and outputs, analog signal interfacing, RS-485, Wi-Fi.</p>
+              </div>
+              <div class="record-field">
+                <h4>Firmware &amp; UI</h4>
+                <p>Embedded firmware with an integrated web-based HMI and custom electronic hardware development.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="eng-record" data-status="proto">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">02</span>
+              <span class="record-name">HELION PLC-08</span>
+              <span class="record-tag">STM32F407VET6 Programmable Controller</span>
+            </span>
+            <span class="status-badge status-proto">Working Prototype</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Build a programmable industrial controller platform around an STM32 Cortex-M4 microcontroller.</p>
+              </div>
+              <div class="record-field">
+                <h4>Hardware &amp; Interfaces</h4>
+                <p>STM32F407VET6 microcontroller, industrial digital inputs, digital output interfacing, analog input and output interfacing, RS-485 communication.</p>
+              </div>
+              <div class="record-field">
+                <h4>Firmware &amp; Hardware</h4>
+                <p>Embedded firmware architecture and custom electronics development.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="eng-record" data-status="proto">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">03</span>
+              <span class="record-name">AES AEGIS</span>
+              <span class="record-tag">60 GHz mmWave Radar Monitoring Demonstrator</span>
+            </span>
+            <span class="status-badge status-proto">Working Prototype</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Create a desktop monitoring and replay demonstrator for 60 GHz mmWave radar data streams.</p>
+              </div>
+              <div class="record-field">
+                <h4>Software &amp; Visualization</h4>
+                <p>Python-based interface built with PySide6 for graphical visualization, data logging, and session replay.</p>
+              </div>
+            </div>
+            <p class="scope-note">Scope Note: Covers demonstrator visualization and logging only; live detection accuracy and range metrics are not claimed without documented test records.</p>
+          </div>
+        </details>
+
+        <details class="eng-record" data-status="done">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">04</span>
+              <span class="record-name">Wireless Crane Hoist Remote Controller</span>
+              <span class="record-tag">Embedded RF Control</span>
+            </span>
+            <span class="status-badge status-done">Completed and Tested</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Design and test a paired wireless transmitter and receiver system for crane hoist control commands.</p>
+              </div>
+              <div class="record-field">
+                <h4>Hardware &amp; RF Link</h4>
+                <p>PIC microcontroller, ESP32, and nRF24L01+ wireless communication modules across transmitter and receiver units.</p>
+              </div>
+            </div>
+            <p class="scope-note">Scope Note: Completed and bench-tested prototype implementation; makes no claim of industrial safety certification, commercial deployment, or suitability for safety-critical operations.</p>
+          </div>
+        </details>
+
+        <details class="eng-record" data-status="done">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">05</span>
+              <span class="record-name">SMPS Design and Development</span>
+              <span class="record-tag">Power Electronics</span>
+            </span>
+            <span class="status-badge status-done">Completed and Tested</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Design, build, and bench-verify switched-mode power supply circuits for embedded and industrial power stages.</p>
+              </div>
+              <div class="record-field">
+                <h4>Engineering Areas</h4>
+                <p>Switched-mode power supplies, power electronics, and electronic circuit development.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="eng-record" data-status="proto">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">06</span>
+              <span class="record-name">Industrial HMI Development</span>
+              <span class="record-tag">Operator Monitoring Interface</span>
+            </span>
+            <span class="status-badge status-proto">Working Prototype</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Develop operator monitoring interfaces tailored for direct communication with industrial embedded controllers.</p>
+              </div>
+              <div class="record-field">
+                <h4>Engineering Areas</h4>
+                <p>Human-machine interface development, industrial monitoring, and embedded system interfacing.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="eng-record" data-status="dev">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">07</span>
+              <span class="record-name">Industrial Data Acquisition System</span>
+              <span class="record-tag">Multi-Channel Signal Capture</span>
+            </span>
+            <span class="status-badge status-dev">Under Development</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Develop an embedded industrial data acquisition system for structured multi-channel signal capture and monitoring.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="eng-record" data-status="dev">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">08</span>
+              <span class="record-name">Industrial Auxiliary Controller</span>
+              <span class="record-tag">Supporting Machine Control</span>
+            </span>
+            <span class="status-badge status-dev">Under Development</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Develop a dedicated auxiliary controller for supporting interfacing, monitoring, and control tasks in industrial equipment.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="eng-record" data-status="dev">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">09</span>
+              <span class="record-name">Variable Frequency Drives</span>
+              <span class="record-tag">Motor Drive Electronics &amp; Firmware</span>
+            </span>
+            <span class="status-badge status-dev">Under Development</span>
+          </summary>
+          <div class="record-body">
+            <div class="record-grid">
+              <div class="record-field">
+                <h4>Engineering Objective</h4>
+                <p>Research and develop power electronics hardware and embedded control firmware for variable frequency drive applications.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Engineering Skills -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <h2 class="section-title">Engineering Skills</h2>
+        <p class="section-sub">Firmware, hardware engineering, industrial automation, and EDA tooling</p>
+      </div>
+
+      <div class="overview-table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Domain</th>
+              <th>Primary Focus</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Programming &amp; Control</td>
+              <td>C, Embedded C, MATLAB, PLC Ladder Logic</td>
+            </tr>
+            <tr>
+              <td>Microcontrollers</td>
+              <td>STM32F407VET6, ESP32, PIC, 8051, Arduino UNO / Nano</td>
+            </tr>
+            <tr>
+              <td>Industrial &amp; RF Comms</td>
+              <td>RS-485, Modbus RTU, RS-232, UART, SPI, I2C, Ethernet, Wi-Fi, Bluetooth Classic, LoRa, nRF24L01+</td>
+            </tr>
+            <tr>
+              <td>Hardware &amp; Power</td>
+              <td>Schematic &amp; Multilayer PCB Layout, SMPS, Signal Conditioning, Isolation, Circuit Protection</td>
+            </tr>
+            <tr>
+              <td>Industrial Automation</td>
+              <td>PLC Hardware/Logic, VFDs, Motor Control, 4–20 mA / 0–10 V I/O, Control Panels</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="record-list">
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">01</span>
+              <span class="record-name">Programming</span>
+              <span class="record-tag">Languages &amp; control logic</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li>C · Embedded C · MATLAB · PLC Ladder Logic</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">02</span>
+              <span class="record-name">Microcontrollers</span>
+              <span class="record-tag">Target families &amp; platforms</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li>STM32F407VET6 · ESP32 · PIC Microcontrollers · 8051 Microcontrollers · Arduino UNO · Arduino Nano</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">03</span>
+              <span class="record-name">Communication</span>
+              <span class="record-tag">Wired buses, industrial protocols &amp; RF links</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li><strong>Serial &amp; On-Board Buses:</strong> UART, SPI, I2C</li>
+              <li><strong>Industrial &amp; Wired Networks:</strong> RS-232, RS-485, Modbus RTU, Ethernet</li>
+              <li><strong>Wireless &amp; RF:</strong> Wi-Fi, Bluetooth Classic, LoRa, nRF24L01+</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">04</span>
+              <span class="record-name">Embedded Firmware</span>
+              <span class="record-tag">Bare-metal drivers, control &amp; system architecture</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li><strong>Core &amp; Peripherals:</strong> GPIO Programming, Bare-Metal Programming, Interrupt Handling, Timers and Counters, PWM Generation, ADC Programming, DAC Programming, Watchdog Timers, Interrupt-Based Communication</li>
+              <li><strong>Display &amp; Human Input:</strong> LCD Interfacing, OLED Interfacing, TFT Display Interfacing, Keypad Interfacing, Button Debouncing</li>
+              <li><strong>Architecture &amp; Control:</strong> Embedded System Architecture, Multitasking, Low-Power Programming, Embedded Web Servers, PID Controller Programming, Motor Control Programming, Data Logging, Error Handling and Fault Detection, Firmware Debugging</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">05</span>
+              <span class="record-name">Hardware Engineering</span>
+              <span class="record-tag">Schematics, PCB layout, assembly &amp; analog/power design</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li><strong>Schematic &amp; PCB Design:</strong> Circuit Design, Schematic Development, PCB Layout Design (Single-Layer, Double-Layer, Multilayer), PCB Footprint Creation, Gerber Generation, Component Selection and BOM Preparation, Electronic Circuit Reverse Engineering</li>
+              <li><strong>Assembly &amp; Bring-Up:</strong> Through-Hole Technology (THT), Surface Mount Technology (SMT), Soldering and Desoldering, PCB Assembly, PCB Testing and Troubleshooting</li>
+              <li><strong>Analog, Power &amp; Protection:</strong> Analog Circuit Design, Mixed-Signal Circuit Design, Power Supply Design, SMPS Design, MOSFET Driver Circuits, Relay Driver Circuits, Optocoupler Interfacing, Sensor Interfacing, ADC and DAC Interfacing, Operational Amplifier Circuits, Voltage and Current Measurement, Signal Conditioning, Electrical Isolation, Circuit Protection</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-index">06</span>
+              <span class="record-name">Industrial Automation</span>
+              <span class="record-tag">PLCs, motor drives, field I/O &amp; panel systems</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li><strong>Controllers &amp; Drives:</strong> PLC Hardware Development, PLC Programming, Ladder Logic Programming, Variable Frequency Drives (VFDs), Servo Motor Control, Stepper Motor Control, DC Motor Control, AC Motor Control</li>
+              <li><strong>Field Devices &amp; Signals:</strong> Industrial Sensors, Proximity Sensors, Photoelectric Sensors, Rotary Encoders, Temperature Controllers, Industrial 4–20 mA Signals, Industrial 0–10 V Signals, Industrial Digital I/O, Industrial Analog I/O</li>
+              <li><strong>Panels, Systems &amp; Diagnostics:</strong> Contactor and Relay Control, Electrical Control Panel Design, Electrical Panel Wiring, Industrial Machine Automation, CNC Machine Interfacing, Industrial IoT, Wireless Industrial Control, Power Electronics, Pneumatic Systems, Hydraulic Systems, Process Automation, Industrial Fault Diagnosis</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <h3 style="margin: 26px 0 12px; font-size: 16px; color: var(--text-primary);">Engineering Software</h3>
+      <div class="overview-table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Tools</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="tool-label"><img src="assets/icons/firmware.svg" alt="" />Firmware Development</span></td>
+              <td>Arduino IDE · STM32CubeIDE · STM32CubeMX · STM32CubeProgrammer · MPLAB X IDE · MikroC PRO for PIC · Visual Studio Code</td>
+            </tr>
+            <tr>
+              <td><span class="tool-label"><img src="assets/icons/hardware.svg" alt="" />Hardware Design &amp; Simulation</span></td>
+              <td>KiCad · NI Multisim · AutoCAD Electrical</td>
+            </tr>
+            <tr>
+              <td><span class="tool-label"><img src="assets/icons/automation.svg" alt="" />Industrial Automation</span></td>
+              <td>OpenPLC Editor</td>
+            </tr>
+            <tr>
+              <td><span class="tool-label"><img src="assets/icons/vcs.svg" alt="" />Version Control</span></td>
+              <td>Git · GitHub</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Inside My Workbench -->
+    <section id="workbench" class="section">
+      <div class="section-head">
+        <h2 class="section-title">Inside My Workbench</h2>
+        <p class="section-sub">Instruments operated during bring-up, power testing, rework, and debugging</p>
+      </div>
+
+      <div class="record-list">
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-name">Measurement and Analysis</span>
+              <span class="record-tag">Signal inspection, component &amp; power measurement</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li>Digital Storage Oscilloscope · Cathode Ray Oscilloscope · Function Generator · Signal Generator · Digital Multimeter · Analog Multimeter · LCR Meter · Clamp Meter · Power Analyzer · Frequency Counter</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-name">Power and Electrical Testing</span>
+              <span class="record-tag">Supply loading, isolation &amp; three-phase testing</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li>DC Regulated Power Supply · Electronic DC Load · Variac · Transformer Testing Equipment · Insulation Resistance Tester · High-Voltage Testing Equipment · Three-Phase Energy Meter · Phase Sequence Meter</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-name">Assembly and Rework</span>
+              <span class="record-tag">Soldering, SMD rework &amp; optical inspection</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li>Soldering Station · Hot Air Rework Station · SMD Rework Station · PCB Inspection Microscope</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="eng-record">
+          <summary>
+            <span class="summary-left">
+              <span class="record-name">Programming and Interfacing</span>
+              <span class="record-tag">Debuggers &amp; industrial serial adapters</span>
+            </span>
+          </summary>
+          <div class="record-body">
+            <ul class="skill-list">
+              <li>ST-Link · PICkit · USB-to-TTL Converter · USB-to-RS485 Converter</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Currently Building -->
+    <section id="rd" class="section">
+      <div class="section-head">
+        <h2 class="section-title">Currently Building</h2>
+        <p class="section-sub">Ongoing research and product development</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="eng-card">
+          <span class="status-badge status-dev">Under Development</span>
+          <h3>Industrial Data Acquisition System</h3>
+          <p>Embedded multi-channel signal capture and structured data handling for industrial monitoring setups.</p>
+        </article>
+        <article class="eng-card">
+          <span class="status-badge status-dev">Under Development</span>
+          <h3>Industrial Auxiliary Controller</h3>
+          <p>Dedicated auxiliary control unit for supporting machine interfacing, state monitoring, and local actuation.</p>
+        </article>
+        <article class="eng-card">
+          <span class="status-badge status-dev">Under Development</span>
+          <h3>Variable Frequency Drives</h3>
+          <p>Power stage hardware and embedded motor-control firmware development for AC drive applications.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ajanta Embedded Systems -->
+    <section id="aes" class="section">
+      <div class="section-head">
+        <h2 class="section-title">Ajanta Embedded Systems</h2>
+        <p class="section-sub">Founder &amp; product development leadership</p>
+      </div>
+
+      <div class="aes-panel">
+        <img class="aes-logo" src="assets/aes-logo.jpg" alt="Ajanta Embedded Systems logo" />
+        <p>As the founder of <strong>Ajanta Embedded Systems (AES)</strong>, I work across both the engineering execution and product planning of industrial electronic systems—taking concepts from client requirement analysis and system architecture through schematic capture, PCB layout, embedded firmware, and hardware-software integration. Alongside prototyping, validation, and quality checks, I manage component sourcing, BOM preparation, cost optimization, manufacturing coordination, technical documentation, and project direction as the company builds practical industrial hardware products.</p>
+      </div>
+    </section>
+
+    <!-- Get in Touch -->
+    <section id="contact" class="section">
+      <div class="section-head">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-sub">Direct engineering and collaboration channels</p>
+      </div>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="https://www.linkedin.com/in/kaushalvadgama925007" target="_blank" rel="noopener noreferrer">
+          <span class="contact-kind">LinkedIn</span>
+          <span class="contact-val">linkedin.com/in/kaushalvadgama925007</span>
+        </a>
+        <a class="contact-card" href="mailto:kaushalmvadgama@gmail.com">
+          <span class="contact-kind">Email</span>
+          <span class="contact-val">kaushalmvadgama@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://github.com/kaushalvadgama1" target="_blank" rel="noopener noreferrer">
+          <span class="contact-kind">GitHub</span>
+          <span class="contact-val">github.com/kaushalvadgama1</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container site-footer">
+    <span>Kaushal Vadgama · Vadodara, Gujarat, India</span>
+    <span><a href="https://github.com/kaushalvadgama1/kaushalvadgama1" target="_blank" rel="noopener noreferrer">Repository</a></span>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById("theme-toggle");
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (e) {}
+      if (saved === "light" || saved === "dark") {
+        root.setAttribute("data-theme", saved);
+      }
+      function updateBtn() {
+        var current = root.getAttribute("data-theme") || "dark";
+        toggle.textContent = current === "dark" ? "Light Mode" : "Dark Mode";
+      }
+      updateBtn();
+      toggle.addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        updateBtn();
+      });
+
+      var filterBtns = document.querySelectorAll(".filter-btn");
+      var projectItems = document.querySelectorAll("#projects details.eng-record");
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var f = btn.getAttribute("data-filter");
+          filterBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          projectItems.forEach(function (item) {
+            var status = item.getAttribute("data-status");
+            item.style.display = (f === "all" || status === f) ? "" : "none";
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
